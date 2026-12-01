@@ -3,32 +3,33 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sweet Scent Collection</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#faf6ed;color:#382b1d;font-family:Arial,sans-serif}
-header{text-align:center;background:#fffaf0;padding:24px;border-bottom:2px solid #b18a45}
+header{text-align:center;padding:23px;background:#fffaf0;border-bottom:2px solid #b18a45}
 header h1{color:#a47b32;letter-spacing:2px}
 nav{background:#a47b32;padding:15px;text-align:center}
-nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
-.hero{text-align:center;padding:65px 15px;background:linear-gradient(120deg,#e9dfc9,#fffaf0)}
-.hero h2{font-size:32px;color:#916b32}
-.btn{background:#a47b32;color:white;padding:12px 20px;border:0;border-radius:5px;cursor:pointer;text-decoration:none;display:inline-block}
-section{padding:35px 15px;text-align:center}
+nav a{color:white;text-decoration:none;margin:9px;font-weight:bold}
+.hero{text-align:center;padding:60px 15px;background:linear-gradient(120deg,#e9dfc9,#fffaf0)}
+.hero h2{color:#916b32;font-size:30px}
+.btn{background:#a47b32;color:white;padding:12px 18px;border:0;border-radius:5px;cursor:pointer;text-decoration:none;display:inline-block}
+section{text-align:center;padding:35px 15px}
 h2{color:#916b32}
 .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;max-width:1000px;margin:auto}
 .product,.cartbox{background:white;padding:16px;border-radius:10px;box-shadow:0 2px 9px #ddd}
-.product img{width:100%;height:200px;object-fit:cover;border-radius:7px}
-.product h3{margin:12px 0 5px}
-.price{color:#a47b32;font-size:19px;font-weight:bold}
-.product button{margin-top:10px}
+.product img{width:100%;height:190px;object-fit:cover;border-radius:7px}
+.price{font-size:19px;color:#a47b32;font-weight:bold}
+.product button{margin-top:8px}
 .cartbox{max-width:650px;margin:auto;text-align:left}
-.cartitem{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #ddd;padding:12px 0}
-.cartitem button{padding:5px 10px;cursor:pointer}
-.total{font-size:22px;color:#926b2e;font-weight:bold;margin:20px 0}
-select{width:100%;padding:13px;margin:10px 0;border:1px solid #c8b58e;border-radius:5px;background:white}
+.cartitem{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #ddd;gap:10px}
+.cartitem button{padding:6px 11px;cursor:pointer}
+.total{font-size:22px;font-weight:bold;color:#926b2e;margin:20px 0}
+input,select{width:100%;padding:13px;margin:7px 0 13px;border:1px solid #c8b58e;border-radius:5px;background:white}
+label{font-weight:bold}
 .about{background:#f0e5d1;line-height:1.8}
+.notice{background:#fff5df;padding:12px;border-radius:6px;font-size:13px;line-height:1.6}
 footer{background:#382b1d;color:white;text-align:center;padding:25px;line-height:2}
 </style>
 </head>
@@ -49,7 +50,7 @@ footer{background:#382b1d;color:white;text-align:center;padding:25px;line-height
 
 <div class="hero" id="home">
 <h2>Discover Your Perfect Fragrance</h2>
-<p>Beautiful perfumes and fragrance oils for every occasion.</p>
+<p>Beautiful perfumes and fragrance oils for everyone.</p>
 <a class="btn" href="#shop">Shop Now</a>
 </div>
 
@@ -63,7 +64,7 @@ footer{background:#382b1d;color:white;text-align:center;padding:25px;line-height
 <h3>Elegant Women's Perfume</h3>
 <p>Beautiful everyday fragrance.</p>
 <p class="price">GH₵85</p>
-<button class="btn" onclick="addToCart('Elegant Women\\'s Perfume',85)">Add to Cart</button>
+<button class="btn" onclick="addToCart('Elegant Women Perfume',85)">Add to Cart</button>
 </div>
 
 <div class="product">
@@ -71,13 +72,13 @@ footer{background:#382b1d;color:white;text-align:center;padding:25px;line-height
 <h3>Classic Men's Perfume</h3>
 <p>Fresh and confident fragrance.</p>
 <p class="price">GH₵95</p>
-<button class="btn" onclick="addToCart('Classic Men\\'s Perfume',95)">Add to Cart</button>
+<button class="btn" onclick="addToCart('Classic Men Perfume',95)">Add to Cart</button>
 </div>
 
 <div class="product">
 <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=500" alt="Perfume oil">
 <h3>Premium Perfume Oil</h3>
-<p>Lovely fragrance for everyday use.</p>
+<p>Lovely everyday fragrance.</p>
 <p class="price">GH₵25</p>
 <button class="btn" onclick="addToCart('Premium Perfume Oil',25)">Add to Cart</button>
 </div>
@@ -93,15 +94,15 @@ footer{background:#382b1d;color:white;text-align:center;padding:25px;line-height
 <div class="product">
 <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?w=500" alt="Men's fragrance">
 <h3>Premium Men's Fragrance</h3>
-<p>Elegant and long-lasting style.</p>
+<p>Elegant fragrance.</p>
 <p class="price">GH₵140</p>
-<button class="btn" onclick="addToCart('Premium Men\\'s Fragrance',140)">Add to Cart</button>
+<button class="btn" onclick="addToCart('Premium Men Fragrance',140)">Add to Cart</button>
 </div>
 
 <div class="product">
-<img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500" alt="Perfume oil bottle">
+<img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500" alt="Perfume oil">
 <h3>Sweet Perfume Oil</h3>
-<p>A lovely scent in a compact bottle.</p>
+<p>A lovely compact fragrance.</p>
 <p class="price">GH₵35</p>
 <button class="btn" onclick="addToCart('Sweet Perfume Oil',35)">Add to Cart</button>
 </div>
@@ -112,32 +113,80 @@ footer{background:#382b1d;color:white;text-align:center;padding:25px;line-height
 <section id="cart">
 <h2>Your Shopping Cart</h2>
 <div class="cartbox">
-<div id="cartitems">Your cart is empty.</div>
-<div class="total" id="total">Total: GH₵0</div>
 
-<label for="payment"><b>Choose your payment method</b></label>
+<div id="cartitems">Your cart is empty.</div>
+<div class="total" id="total">Product total: GH₵0</div>
+
+<h3>Customer Information</h3>
+
+<label for="customer">Full name</label>
+<input id="customer" placeholder="Enter your full name">
+
+<label for="phone">Phone number</label>
+<input id="phone" type="tel" placeholder="Enter your phone number">
+
+<h3>Delivery or Pickup</h3>
+
+<label for="delivery">Choose fulfilment method</label>
+<select id="delivery" onchange="updateDelivery()">
+<option value="delivery">Nationwide delivery</option>
+<option value="pickup">Customer pickup</option>
+</select>
+
+<div id="deliveryFields">
+<label for="region">Select your region</label>
+<select id="region" onchange="updateDelivery()">
+<option value="">Choose region</option>
+<option>Greater Accra</option>
+<option>Ashanti</option>
+<option>Central</option>
+<option>Eastern</option>
+<option>Western</option>
+<option>Western North</option>
+<option>Volta</option>
+<option>Oti</option>
+<option>Northern</option>
+<option>Savannah</option>
+<option>North East</option>
+<option>Upper East</option>
+<option>Upper West</option>
+<option>Bono</option>
+<option>Bono East</option>
+<option>Ahafo</option>
+</select>
+
+<label for="town">Town or city</label>
+<input id="town" placeholder="Enter your town or city">
+
+<label for="address">Delivery address</label>
+<input id="address" placeholder="House number, street or landmark">
+</div>
+
+<div class="notice" id="deliveryInfo">
+Estimated delivery: GH₵20 for Greater Accra, GH₵30 for Ashanti, GH₵45 for other regions. Final courier fee will be confirmed before payment.
+</div>
+
+<h3>Payment Method</h3>
+<label for="payment">Choose payment preference</label>
 <select id="payment">
 <option>Mobile Money</option>
 <option>Debit or Credit Card</option>
 <option>Cash on Delivery</option>
 </select>
 
-<p><small>Payment arrangements will be confirmed through WhatsApp. Online payments are not yet activated.</small></p>
+<div class="total" id="grandTotal">Estimated total: GH₵0</div>
 
-<label for="customer"><b>Your name</b></label>
-<select id="delivery">
-<option>Delivery</option>
-<option>Customer pickup</option>
-</select>
-<input id="customer" placeholder="Enter your name" style="width:100%;padding:12px;margin:10px 0;border:1px solid #c8b58e;border-radius:5px">
+<p class="notice">Online payments are not yet activated. Payment arrangements and final delivery charges will be confirmed through WhatsApp.</p>
 
 <button class="btn" style="width:100%" onclick="checkout()">Place Order on WhatsApp</button>
+
 </div>
 </section>
 
 <section class="about" id="about">
 <h2>About Sweet Scent Collection</h2>
-<p>Welcome to Sweet Scent Collection! We bring you beautiful and affordable fragrances for men and women. Our goal is to help everyone find a scent they love.</p>
+<p>We bring you beautiful and affordable fragrances for men and women. Find your signature scent with us.</p>
+<p>Serving customers throughout Ghana.</p>
 </section>
 
 <section id="contact">
@@ -156,10 +205,9 @@ let cart=[];
 
 function addToCart(name,price){
 let item=cart.find(p=>p.name===name);
-if(item){item.qty++;}
-else{cart.push({name,price,qty:1});}
+if(item)item.qty++;
+else cart.push({name,price,qty:1});
 renderCart();
-alert(name+" added to your cart!");
 }
 
 function changeQty(index,change){
@@ -171,7 +219,7 @@ renderCart();
 function renderCart(){
 let box=document.getElementById("cartitems");
 if(cart.length===0){
-box.innerHTML="Your cart is empty.";
+box.textContent="Your cart is empty.";
 }else{
 box.innerHTML=cart.map((p,i)=>`
 <div class="cartitem">
@@ -182,35 +230,86 @@ box.innerHTML=cart.map((p,i)=>`
 </div>
 </div>`).join("");
 }
-let total=cart.reduce((sum,p)=>sum+p.price*p.qty,0);
-document.getElementById("total").textContent="Total: GH₵"+total;
+let total=cart.reduce((s,p)=>s+p.price*p.qty,0);
+document.getElementById("total").textContent="Product total: GH₵"+total;
+updateDelivery();
+}
+
+function deliveryFee(){
+if(document.getElementById("delivery").value==="pickup")return 0;
+let region=document.getElementById("region").value;
+if(region==="Greater Accra")return 20;
+if(region==="Ashanti")return 30;
+if(region==="")return 0;
+return 45;
+}
+
+function updateDelivery(){
+let pickup=document.getElementById("delivery").value==="pickup";
+document.getElementById("deliveryFields").style.display=pickup?"none":"block";
+
+let fee=deliveryFee();
+let total=cart.reduce((s,p)=>s+p.price*p.qty,0);
+
+if(pickup){
+document.getElementById("deliveryInfo").textContent=
+"Customer pickup selected. Delivery fee: GH₵0. We will arrange the pickup location with you.";
+}else{
+document.getElementById("deliveryInfo").textContent=
+"Estimated delivery fee: GH₵"+fee+". Final courier fee will be confirmed before payment.";
+}
+document.getElementById("grandTotal").textContent=
+"Estimated total: GH₵"+(total+fee);
 }
 
 function checkout(){
-if(cart.length===0){
-alert("Please add a perfume to your cart first.");
-return;
-}
+if(cart.length===0){alert("Please add a perfume to your cart.");return;}
+
 let name=document.getElementById("customer").value.trim();
-if(!name){
-alert("Please enter your name.");
+let phone=document.getElementById("phone").value.trim();
+let method=document.getElementById("delivery").value;
+let payment=document.getElementById("payment").value;
+
+if(!name||!phone){
+alert("Please enter your name and phone number.");
 return;
 }
-let payment=document.getElementById("payment").value;
-let delivery=document.getElementById("delivery").value;
-let total=cart.reduce((sum,p)=>sum+p.price*p.qty,0);
 
-let message="Hello Sweet Scent Collection! I want to place an order.%0A%0A";
-message+="Customer: "+encodeURIComponent(name)+"%0A";
+let fee=deliveryFee();
+let subtotal=cart.reduce((s,p)=>s+p.price*p.qty,0);
+let message="Hello Sweet Scent Collection! I want to place an order.\n\n";
+message+="Customer: "+name+"\nPhone: "+phone+"\n\n";
+
 cart.forEach(p=>{
-message+=encodeURIComponent(p.name+" x "+p.qty+" = GH₵"+(p.price*p.qty))+"%0A";
+message+=p.name+" x "+p.qty+" = GH₵"+(p.price*p.qty)+"\n";
 });
-message+="%0ATotal: GH₵"+total+"%0A";
-message+="Payment: "+encodeURIComponent(payment)+"%0A";
-message+="Fulfilment: "+encodeURIComponent(delivery);
 
-window.open("https://wa.me/233538914595?text="+message,"_blank");
+message+="\nProduct total: GH₵"+subtotal+"\n";
+message+="Fulfilment: "+(method==="pickup"?"Customer pickup":"Nationwide delivery")+"\n";
+
+if(method==="delivery"){
+let region=document.getElementById("region").value;
+let town=document.getElementById("town").value.trim();
+let address=document.getElementById("address").value.trim();
+
+if(!region||!town||!address){
+alert("Please complete your region, town and delivery address.");
+return;
 }
+message+="Region: "+region+"\nTown: "+town+"\nAddress: "+address+"\n";
+message+="Estimated delivery fee: GH₵"+fee+"\n";
+}else{
+message+="Pickup location: Please arrange with me.\n";
+}
+
+message+="Payment preference: "+payment+"\n";
+message+="Estimated total: GH₵"+(subtotal+fee);
+message+="\nPlease confirm availability, delivery charges and payment instructions.";
+
+window.open("https://wa.me/233538914595?text="+encodeURIComponent(message),"_blank");
+}
+
+updateDelivery();
 </script>
 </body>
 </html>
